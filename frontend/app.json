@@ -1,0 +1,82 @@
+{
+  "expo": {
+    "name": "Amanah Bank",
+    "slug": "amanah-bank",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "jsEngine": "hermes",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "CFBundleShortVersionString": "1.0.0",
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": false,
+          "NSExceptionDomains": {}
+        },
+        "UIBackgroundModes": ["audio"],
+        "CFBundleURLTypes": [
+          {
+            "CFBundleURLSchemes": ["ite152bank"]
+          }
+        ]
+      }
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "USE_FINGERPRINT",
+        "USE_BIOMETRIC"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.ite152.bank",
+      "intentFilters": [
+        {
+          "action": "android.intent.action.VIEW",
+          "autoVerify": "true",
+          "data": ["android.intent.data.category.DEFAULT", "android.intent.data.category.DEFAULT"],
+          "flags": ["android.intent.flags.BROWSABLE"]
+        }
+      ],
+      "manifest": {
+        "android:extractNativeLibs": "true"
+      },
+      "config": {
+        "googleServices": {
+          "googleServicesFile": "./google-services.json"
+        }
+      }
+    },
+    "plugins": [
+      [
+        "expo-screen-orientation",
+        {
+          "orientations": ["portrait", "portrait-upside-down"]
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow $(PRODUCT_NAME) to use Face ID for authentication.",
+          "fingerprintPermission": "Allow $(PRODUCT_NAME) to use fingerprint for authentication."
+        }
+      ]
+    ],
+    "extra": {
+      "apiUrl": "http://localhost:3000/api/v1",
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    }
+  }
+}

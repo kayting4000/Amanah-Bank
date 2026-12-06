@@ -1,0 +1,51 @@
+{
+  "cli": {
+    "version": ">= latest",
+    "name": "ite152-bank",
+    "account": ""
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "ios": {
+        "resourceRoot": "https://exp.host/--/ite152-bank/ios/",
+        "useXcodeProject": true
+      },
+      "android": {
+        "resourceRoot": "https://exp.host/--/ite152-bank/android/",
+        "useAndroidStudioProject": true
+      }
+    },
+    "preview": {
+      "developmentClient": true,
+      "distribution": "test",
+      "ios": {
+        "resourceRoot": "https://exp.host/--/ite152-bank/ios/",
+        "useXcodeProject": true
+      },
+      "android": {
+        "resourceRoot": "https://exp.host/--/ite152-bank/android/",
+        "useAndroidStudioProject": true
+      }
+    },
+    "production": {
+      "ios": {
+        "resourceRoot": "https://exp.host/--/ite152-bank/ios/",
+        "useXcodeProject": true
+      },
+      "android": {
+        "resourceRoot": "https://exp.host/--/ite152-bank/android/",
+        "useAndroidStudioProject": true
+      }
+    }
+  },
+  "submit": {
+    "ios": {
+      "appStoreId": ""
+    },
+    "android": {
+      "playStoreId": ""
+    }
+  }
+}
